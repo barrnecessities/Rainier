@@ -1,9 +1,9 @@
 name: Daily Marketing Brief
 
 on:
-  schedule:
-    # 11:00 UTC = 7:00am ET (EDT). Adjust as you like; cron is always UTC.
-    - cron: "0 11 * * *"
+  # Retired 2026-12-14: superseded by the "Twice-daily personal newspaper"
+  # Claude scheduled task, which now emails the Kindle directly. Kept as a
+  # manual-only workflow in case it's ever needed again.
   workflow_dispatch: {} # manual "Run workflow" button
 
 jobs:
